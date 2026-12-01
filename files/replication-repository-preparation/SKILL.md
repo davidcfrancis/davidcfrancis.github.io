@@ -3,7 +3,7 @@ name: replication-repository-preparation
 description: Read-only audit of an existing research code package and manuscript against DIME/World Bank and AEA reproducibility standards. Identify concrete author actions and approval requests for repository preparation. Never edit, delete, execute, or publish project files without explicit, separately scoped user permission.
 ---
 
-# Replication Repository Preparation (AEA & DIME) — v7
+# Replication Repository Preparation (AEA & DIME) — v1
 
 Prepared by ChatGPT (OpenAI), GPT-6.2, 2026-12-01. Exact model build identifier unavailable. Updated on 2026-12-01; incorporates a strictly read-only default and explicit, scoped authorization for all actions.
 
