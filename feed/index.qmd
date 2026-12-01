@@ -2,7 +2,7 @@
 title: "What I'm reading"
 ---
 
-A running list of research, books, articles, and other work I've found interesting. Inclusion in this list is not an endorsement of their content.
+A running list of research, books, articles, and other work I've found interesting. Inclusion in this list is not an endorsement of their content. But sometimes the list features readings that cite the good work of colleagues.
 
 | Added | Type | Source | Title |
 |---|---|---|---|
