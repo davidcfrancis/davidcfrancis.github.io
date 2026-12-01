@@ -8,6 +8,14 @@ Everything here is on [GitHub](https://github.com/davidcfrancis).
 
 In progress.
 
-## Tools
+## Tools and AI skills
 
-Nothing published yet.
+### Replication Repository Preparation (AEA & DIME)
+
+When writing a paper, researchers often develop a workflow that eventually needs to be turned into a replication package. This skill works with your preferred AI tool (provided it supports skills or uploaded instructions) to help align replication packages with the requirements of repositories such as the World Bank's DIME Reproducible Research Repository and the American Economic Association (AEA).
+
+Users should **not take the output as given**, but rather treat it as an audit of their code and review any proposed changes and resulting outputs. The skill requires both the existing research code package and a version of the manuscript, preferably in PDF format.
+
+**Attribution:** Adapted from the World Bank's [Reproducibility Package skill (Author Edition)](https://github.com/worldbank/wb-reproducible-research-repository/tree/main/ai-skills/reproducibility-skill), developed by Impact Analytics and [Ruggero Doino](https://github.com/rdoino-wb), with additional guidance for AEA submissions. This is an independent adaptation, developed with assistance from ChatGPT, and is not an official World Bank or AEA tool.
+
+[Download the skill (SKILL.md)](https://raw.githubusercontent.com/davidcfrancis/davidcfrancis.github.io/main/files/replication-repository-preparation/SKILL.md) · [View on GitHub](https://github.com/davidcfrancis/davidcfrancis.github.io/blob/main/files/replication-repository-preparation/SKILL.md)
