@@ -4,6 +4,8 @@ name: Publish site
   push:
     branches: ["main"]
   workflow_dispatch:
+  schedule:
+    - cron: '17 8 1 * *'
 
 permissions:
   contents: read
@@ -16,6 +18,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: quarto-dev/quarto-actions/setup@v2
+      - name: Archive older reading entries
+        run: python3 scripts/archive_reading.py
       - name: Render site
         run: quarto render
       - uses: actions/upload-pages-artifact@v3
