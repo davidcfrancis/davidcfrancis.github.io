@@ -11,12 +11,12 @@ $font-size-root: 17px;
 $line-height-base: 1.62;
 
 // Palette
-$ink:        #16202b;   // near-black, cool
+$ink:        #192329;   // near-black, cool
 $paper:      #fcfcfa;
-$rule:       #dde1e6;
-$muted:      #5c6672;
-$accent:     #1f5f6b;   // deep teal
-$accent-lit: #2d8b9c;
+$rule:       #e1e6e3;
+$muted:      #505f63;
+$accent:     #085958;   // deep teal
+$accent-lit: #073f42;
 
 $body-bg:    $paper;
 $body-color: $ink;
@@ -34,39 +34,57 @@ $toc-color: $muted;
 
 body { -webkit-font-smoothing: antialiased; }
 
-h1, h2, h3 {
+main h1, main h2, main h3, .navbar-title {
+  font-family: "Spectral", Georgia, serif;
   font-weight: 500;
-  letter-spacing: -0.012em;
+  letter-spacing: -0.018em;
+  line-height: 1.22;
 }
 
-h1.title {
-  font-size: 2.1rem;
-  margin-bottom: 0.2rem;
+main #title-block-header { margin: 1.25rem 0 1.6rem; }
+main h1.title {
+  font-size: clamp(2.15rem, 4vw, 2.75rem);
+  letter-spacing: -0.032em;
+  margin-bottom: 0;
 }
-
-h2 {
-  font-size: 1.32rem;
-  margin-top: 3rem;
-  padding-bottom: 0.45rem;
+main h2 {
+  font-size: 1.56rem;
+  color: $accent;
+  margin: 2.6rem 0 0;
+  padding-bottom: .65rem;
   border-bottom: 1px solid $rule;
 }
-
-a {
-  text-decoration: none;
-  border-bottom: 1px solid rgba($accent, 0.32);
-  transition: border-color 0.15s ease, color 0.15s ease;
+main h3 { font-size: 1.3rem; margin-top: 1.6rem; }
+main a:not(.anchorjs-link), .nav-footer a {
+  color: $accent;
+  text-decoration: underline;
+  text-decoration-color: rgba($accent, 0.38);
+  text-underline-offset: .2em;
+  text-decoration-thickness: 1px;
 }
-a:hover { color: $accent-lit; border-bottom-color: $accent-lit; }
+main a:not(.anchorjs-link):hover, .nav-footer a:hover {
+  color: $accent-lit;
+  text-decoration-color: currentColor;
+}
+a:focus-visible { outline: 2px solid $accent; outline-offset: 4px; }
 
-.navbar { border-bottom: 1px solid $rule; }
-.navbar-title { font-family: "Spectral", serif; font-weight: 500; letter-spacing: 0; }
-.navbar .nav-link { font-size: 0.95rem; }
+header .navbar { border-bottom: 1px solid $rule; padding-top: .9rem; padding-bottom: .9rem; }
+.navbar .navbar-title { font-size: 1.36rem; }
+.navbar .nav-link { font-size: .98rem; }
+.navbar .nav-link.active .menu-text, .navbar .nav-link:hover .menu-text {
+  color: $accent;
+  border-bottom: 2px solid currentColor;
+  padding-bottom: .22rem;
+}
+@media (min-width: 992px) {
+  .navbar .nav-item { margin: 0 .25rem; }
+}
 
 // ---------- Eyebrow labels (mono utility face) ----------
 
 .eyebrow {
   font-family: "IBM Plex Mono", monospace;
-  font-size: 0.7rem;
+  font-size: 0.76rem;
   font-weight: 500;
   letter-spacing: 0.13em;
   text-transform: uppercase;
@@ -79,17 +97,19 @@ a:hover { color: $accent-lit; border-bottom-color: $accent-lit; }
 
 .paper {
   display: grid;
-  grid-template-columns: 8.5rem 1fr;
+  grid-template-columns: 9.2rem minmax(0, 1fr);
   gap: 0 2rem;
-  padding: 1.6rem 0;
+  padding: 1.65rem 0;
   border-top: 1px solid $rule;
 }
 
-.paper:last-of-type { border-bottom: 1px solid $rule; }
+.level2 > h2 + .paper { border-top: 0; }
+.paper p { margin-bottom: 0; }
+.paper .rail p { overflow-wrap: anywhere; }
 
 .paper .rail {
   font-family: "IBM Plex Mono", monospace;
-  font-size: 0.72rem;
+  font-size: 0.78rem;
   line-height: 1.7;
   color: $muted;
   padding-top: 0.35rem;
@@ -108,15 +128,18 @@ a:hover { color: $accent-lit; border-bottom-color: $accent-lit; }
 .paper .rail .source {
   display: block;
   margin-top: 0.5rem;
-  font-size: 0.68rem;
+  font-size: 0.76rem;
 }
 
-.paper h3 {
-  font-size: 1.12rem;
-  line-height: 1.4;
+.paper h3, #replication-packages h3 {
+  font-size: 1.31rem;
+  line-height: 1.25;
   margin: 0 0 0.3rem 0;
-  font-weight: 500;
+  font-weight: 600;
 }
+#replication-packages > .level3 { padding-top: 1.55rem; }
+#replication-packages > .level3 + .level3 { border-top: 1px solid $rule; }
+#replication-packages h3 + p { color: $muted; margin-bottom: .5rem; }
 
 .paper .coauthors {
   font-size: 0.92rem;
@@ -125,15 +148,16 @@ a:hover { color: $accent-lit; border-bottom-color: $accent-lit; }
 }
 
 .paper .links {
-  font-size: 0.85rem;
+  font-size: 0.94rem;
   margin-top: 0.7rem;
 }
-.paper .links a { margin-right: 1.1rem; }
+.paper .links a, #replication-packages a:not(.anchorjs-link) { font-weight: 600; }
 
 // Inline one-line project summary
 .paper .summary {
-  font-size: 0.92rem;
-  color: lighten($ink, 14%);
+  font-size: 0.98rem;
+  line-height: 1.55;
+  color: #354347;
   margin-top: 0.35rem;
 }
 
@@ -159,11 +183,15 @@ a:hover { color: $accent-lit; border-bottom-color: $accent-lit; }
 // ---------- Landing ----------
 
 .lede {
-  font-family: "Spectral", serif;
+  font-family: "Spectral", Georgia, serif;
   font-size: 1.22rem;
   line-height: 1.55;
   margin-bottom: 2rem;
 }
+
+.eyebrow + .lede { margin-top: 1.35rem; }
+.lede + .eyebrow { padding-top: 1.45rem; border-top: 1px solid $rule; }
+.lede + .eyebrow p { margin-bottom: .55rem; }
 
 .headshot {
   float: right;
@@ -174,11 +202,17 @@ a:hover { color: $accent-lit; border-bottom-color: $accent-lit; }
 
 // ---------- Responsive ----------
 
-@media (max-width: 620px) {
+@media (max-width: 700px) {
   .paper { grid-template-columns: 1fr; gap: 0.5rem; }
   .paper .rail { padding-top: 0; }
+  .paper .rail p { display: flex; flex-wrap: wrap; align-items: baseline; }
+  .paper { padding: 1.3rem 0; }
+  .paper h3, #replication-packages h3 { font-size: 1.2rem; }
+  main #title-block-header { margin: .7rem 0 1.15rem; }
+  .lede { font-size: 1.1rem; }
+  header .navbar { padding-top: .6rem; padding-bottom: .6rem; }
   .paper .rail .stage, .paper .rail .year, .paper .rail .source {
-    display: inline; margin-right: 0.8rem;
+    display: inline; margin: 0 .75rem 0 0;
   }
   .headshot { float: none; display: block; margin: 0 0 1.5rem 0; }
 }
@@ -200,4 +234,16 @@ table th {
 table td:first-child,
 table th:first-child {
   white-space: nowrap;
+}
+
+// On narrow screens, put the reading title below its three metadata fields.
+@media (max-width: 700px) {
+  main > p + table.caption-top.table {
+    display: block;
+    thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    tbody { display: block; }
+    tr { display: flex; flex-wrap: wrap; align-items: baseline; padding: 1rem 0; border-top: 1px solid $rule; }
+    td { padding: 0 .85rem .25rem 0; border: 0; color: $muted; font-size: .82rem; }
+    td:last-child { flex: 0 0 100%; padding: .15rem 0 0; font-size: 1rem; }
+  }
 }
