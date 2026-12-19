@@ -2,9 +2,15 @@
 title: "Code"
 ---
 
-Everything here is on [GitHub](https://github.com/davidcfrancis).
+[GitHub](https://github.com/davidcfrancis)
 
 ## Replication packages
+
+### Adopting Fast and Slow: Cross-Country Evidence on Business Adoption of Artificial Intelligence
+
+Elwyn Davies, David Francis, Filip Jolevski, Gaurav Nayyar, Katherine Stapleton and Shu Yu
+
+[Reproducibility package (World Bank)](https://reproducibility.worldbank.org/catalog/712) · [Working paper](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099222112182686499)
 
 ### The Right Reform at the Right Time: Sexual Harassment Legislation and Female Labor Force Participation
 
