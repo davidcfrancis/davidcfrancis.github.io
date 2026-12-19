@@ -22,16 +22,22 @@ Stata 19 · Includes data, code, dependencies and instructions. Last run by the 
 
 ## Tools and AI skills
 
-### Replication Repository Preparation (AEA & DIME)
+### Replication Package Closer (AEA & DIME)
 
-**Current version: v1 (December 1, 2026).**
+**Current version: v15 (December 16, 2026).**
 
-When writing a paper, researchers often develop a workflow that eventually needs to be turned into a replication package. This skill works with your preferred AI tool (provided it supports skills or uploaded instructions) to help align replication packages with the requirements of repositories such as the World Bank's DIME Reproducible Research Repository and the American Economic Association (AEA).
+When writing a paper, researchers often develop a workflow that eventually needs to be turned into a replication package. This skill works with your preferred AI tool (provided it supports skills or uploaded instructions) to help align replication packages with the requirements of repositories such as the World Bank's DIME Reproducible Research Repository and the American Economic Association (AEA). It supports code audits, streamlined packages, documented dependencies and a single results report for verification against the manuscript.
 
 Users should **not take the output as given**, but rather treat it as an audit of their code and review any proposed changes and resulting outputs. The skill requires both the existing research code package and a version of the manuscript, preferably in PDF format. The audit is strictly read-only by default: any proposed modifications, deletions, execution, or publication require explicit authorization from the researcher.
 
-**Attribution:** Adapted from the World Bank's [Reproducibility Package skill (Author Edition)](https://github.com/worldbank/wb-reproducible-research-repository/tree/main/ai-skills/reproducibility-skill), developed by Impact Analytics and [Ruggero Doino](https://github.com/rdoino-wb), with additional guidance for AEA submissions. This is an independent adaptation, developed with assistance from ChatGPT, and is not an official World Bank or AEA tool.
+[Download the skill (SKILL.md)](https://raw.githubusercontent.com/davidcfrancis/davidcfrancis.github.io/main/files/replication-repository-preparation/SKILL.md) · [GitHub source](https://github.com/davidcfrancis/davidcfrancis.github.io/blob/main/files/replication-repository-preparation/SKILL.md) · [Full Git history](https://github.com/davidcfrancis/davidcfrancis.github.io/commits/main/files/replication-repository-preparation/SKILL.md)
 
-[Download the skill (SKILL.md)](https://raw.githubusercontent.com/davidcfrancis/davidcfrancis.github.io/main/files/replication-repository-preparation/SKILL.md)
+### Replication Review
 
-[Full Git history](https://github.com/davidcfrancis/davidcfrancis.github.io/commits/main/files/replication-repository-preparation/SKILL.md).
+**Current publication: December 18, 2026.**
+
+A companion skill for comparing a local replication run with the manuscript and appendices. It uses the combined results report to check tables, figures and in-text claims, identify discrepancies, and work through research decisions one at a time.
+
+[Download the skill (SKILL.md)](https://raw.githubusercontent.com/davidcfrancis/davidcfrancis.github.io/main/files/replication-review/SKILL.md) · [GitHub source](https://github.com/davidcfrancis/davidcfrancis.github.io/blob/main/files/replication-review/SKILL.md) · [Full Git history](https://github.com/davidcfrancis/davidcfrancis.github.io/commits/main/files/replication-review/SKILL.md)
+
+**Attribution:** Replication Package Closer is adapted from the World Bank's [Reproducibility Package skill (Author Edition)](https://github.com/worldbank/wb-reproducible-research-repository/tree/main/ai-skills/reproducibility-skill), developed by Impact Analytics and [Ruggero Doino](https://github.com/rdoino-wb), with additional guidance for AEA submissions. Replication Review is its companion. Both are independent tools developed with assistance from ChatGPT and are not official World Bank or AEA tools.
