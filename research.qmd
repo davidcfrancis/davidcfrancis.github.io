@@ -56,6 +56,9 @@ Examines how repeated exposure to drought â€” as distinct from a single shock â€
 ::: {.summary}
 Asks how the adoption of sexual harassment legislation relates to female labor force participation across countries, and whether the response varies with baseline participation.
 :::
+::: {.links}
+[Replication package (ZIP)](files/right-reform-right-time/20261218_RightReformRightTime_replication.zip)
+:::
 :::
 :::
 

@@ -6,7 +6,13 @@ Everything here is on [GitHub](https://github.com/davidcfrancis).
 
 ## Replication packages
 
-In progress.
+### The Right Reform at the Right Time: Sexual Harassment Legislation and Female Labor Force Participation
+
+David C. Francis, Fabiola Saavedra-Caballero and Ana Maria Tribin
+
+[Download replication package (ZIP, 3.4 MB)](files/right-reform-right-time/20261218_RightReformRightTime_replication.zip) · [GitHub](https://github.com/davidcfrancis/davidcfrancis.github.io/blob/main/files/right-reform-right-time/20261218_RightReformRightTime_replication.zip)
+
+Stata 19 · Includes data, code, dependencies and instructions. Last run by the authors on December 18, 2026.
 
 ## Tools and AI skills
 
