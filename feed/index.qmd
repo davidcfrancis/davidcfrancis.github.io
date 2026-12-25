@@ -6,6 +6,7 @@ A running list of research, books, articles, and other work I've found interesti
 
 | Added | Type | Source | Title |
 |---|---|---|---|
+| Dec., 2026 | Paper | NBER | [Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship](https://www.nber.org/papers/w36158) |
 | Dec., 2026 | Paper | NBER | [Easy to Collect, Costly to Bear: Mobile Money Taxation and Network Spillovers in Tanzania](https://www.nber.org/papers/w36065) |
 | Dec., 2026 | Paper | NBER | [Gender Disparities in the Welfare Effect of the Minimum Wage](https://www.nber.org/papers/w36076) |
 | Aug., 2026 | Paper | NBER | [A Model of Global Firms and Capital Markets](https://www.nber.org/papers/w35652) |
